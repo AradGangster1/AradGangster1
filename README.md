@@ -1,6 +1,6 @@
 ﻿<h1 align="center">Hi, I'm AradGangster 👋</h1>
 <p align="center">
-  <b>14yo Software Developer · Android (Kotlin / Jetpack Compose) · Python</b><br/>
+  <b>Software Developer · Android (Kotlin / Jetpack Compose) · Python</b><br/>
   Focused on clean architecture, high-craft UI, and real-world performance.
 </p>
 
