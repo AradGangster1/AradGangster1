@@ -16,7 +16,6 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[AetherMusic](https://github.com/AradGangster1/AetherMusic)** | Modern local Android music player with Material 3 Expressive, Liquid Glass (`Haze`), dynamic colors (`MaterialKolor`), 10-band EQ/DSP, and Shizuku support. | Kotlin · Jetpack Compose · Media3 · Haze |
-| **[Omni Manager](https://github.com/AradGangster1/omni-manager)** | All-in-one utility & management app built for speed and precision. | Kotlin · Android |
 
 ---
 
