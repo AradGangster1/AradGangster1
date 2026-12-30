@@ -1,4 +1,4 @@
-﻿<h1 align="center">Hi, I'm AradGangster 👋</h1>
+<h1 align="center">Hi, I'm AradGangster 👋</h1>
 <p align="center">
   <b>Software Developer · Android (Kotlin / Jetpack Compose) · Python</b><br/>
   Focused on clean architecture, high-craft UI, and real-world performance.
@@ -15,7 +15,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[AetherMusic](https://github.com/AradGangster1/AetherMusic)** | Modern local Android music player with Material 3 Expressive, Liquid Glass (`Haze`), dynamic colors (`MaterialKolor`), 10-band EQ/DSP, and Shizuku support. | Kotlin · Jetpack Compose · Media3 · Haze |
+| **[AradMusic](https://github.com/AradGangster1/AradMusic)** | Modern local Android music player with Material 3 Expressive, Liquid Glass (`Haze`), dynamic colors (`MaterialKolor`), 10-band EQ/DSP, and Shizuku support. | Kotlin · Jetpack Compose · Media3 · C++ DSP |
 
 ---
 
@@ -30,7 +30,7 @@
 ### 🎯 Current Goals
 
 - Mastering Python fundamentals, algorithms, and software architecture
-- Shipping world-standard open-source Android apps (`AetherMusic 1.0.0`)
+- Shipping world-standard open-source Android apps (`AradMusic`)
 - Strengthening math, physics, and English toward a global software engineering career
 
 ---
