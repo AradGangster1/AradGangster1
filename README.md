@@ -31,7 +31,7 @@
 
 - Mastering Python fundamentals, algorithms, and software architecture
 - Shipping world-standard open-source Android apps (`AradMusic`)
-- Strengthening math, physics, and English toward a global software engineering career
+
 
 ---
 
